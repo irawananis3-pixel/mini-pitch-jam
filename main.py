@@ -11,9 +11,9 @@ import os
 
 PITCH = (
     "Lantern Cart: Last Stall of the Night Market\n"
-    "You push a glowing food cart through a night market that rebuilds itself every dusk, serving dishes to customers who only exist for one night.\n"
+    "You push a glowing food cart through a night market that rebuilds itself every dusk, serving dishes to ghosts who only exist for one night.\n"
     "In the first 30 seconds you roll to a lit stall, read three customers' cravings, and fry, flip, and hand over the first order before their patience lanterns burn out.\n"
-    "Every run reshuffles the market map, the menu, and which regulars appear, and each dish you serve unlocks a new recipe that changes what the next night's crowd craves."
+    "Every run reshuffles the market map, the menu, and the regulars, and each dish you serve unlocks a new recipe that changes what the next night's crowd craves."
 )
 
 
